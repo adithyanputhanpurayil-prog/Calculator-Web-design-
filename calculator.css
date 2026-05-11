@@ -1,0 +1,35 @@
+.calc{
+    width: 400px;
+    height: 500px;
+    background: grey;
+    margin-left: 476px;
+    border: solid orange;
+    border-radius: 50px;
+    border-width: 5px;
+    margin-top: 100px;
+}
+#screen{
+    width: 80%;
+    margin-left: 32px;
+    height: 40px;
+    margin-top: 30px;
+    pointer-events: none;
+    background: bisque;
+    border-radius: 12px;
+    font-size: 19px;
+    border: solid white;
+    padding-left: 20px;
+    padding-top: 8px;
+    font-weight:bold;
+}
+.btn{
+    width: 60px;
+    height: 45px;
+    margin-left: 30px;
+    margin-top: 30px;
+    background: bisque;
+    border: solid white;
+    border-radius: 5px;
+    font-size:20px;
+    font-weight:bold;
+}
